@@ -68,7 +68,7 @@ No template → `## Why` + `## Test plan`, and nothing else unless the change ca
 
 ## 6. Review and create
 
-Ask with `AskUserQuestion`: **Create** / **Revise** / **Cancel**, with the title and full body as the `preview` of **Create** (listed first). The preview is the only place the draft is guaranteed to be seen — never ask without it. On *Revise*, apply the feedback and ask again with the new draft.
+Write the title and full body as the text of your reply (a draft that exists only in thinking was never shown), end it with "Create, revise or cancel?", and stop to wait for the user's answer. Don't use `AskUserQuestion` here: its dialog can hide the text above it, so the user would decide without seeing the draft. On *Revise*, apply the feedback and show the new draft the same way.
 
 On approval, create with `gh pr create --base <base>`, body via HEREDOC. Print the PR URL.
 
