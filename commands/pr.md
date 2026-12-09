@@ -36,7 +36,7 @@ After analyzing, search available memory/knowledge tools using keywords from the
 
 - Stage specific files (never `-A`, never `.env` or credentials).
 - Re-check `git diff --staged` before writing the message — describe **only** what's actually staged.
-- Use the conversation for the *why*, not the *what*.
+- Use the conversation for the *why*, not the *what*. State it as facts about the product or code, never who asked for it.
 - Message: one-line summary + up to 3 bullets. HEREDOC.
 - Nothing staged → skip.
 
@@ -55,6 +55,7 @@ Push the current branch with `-u` if needed.
 Rules:
 
 - Lead with **why** — symptom, goal, or constraint. Don't restate the title.
+- The PR speaks for its author. State the why as facts about the product or code, never who asked for it ("X asked to…", "per the user's request") or how the work was done (sessions, agents, reviews).
 - Describe **behavior**, not implementation. No file, class, or method names; the diff shows those.
 - If a sentence restates the diff, the title, or the branch, delete it. That includes `(unchanged)` notes and `Ticket:` / `Branch:` / `JIRA:` metadata lines.
 - Don't report CI-verifiable output — test counts, lint, typecheck, coverage.
